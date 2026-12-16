@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0B0B0C">
+  <meta name="description" content="Tournament sign-ups for the Streator Bulldog Wrestling Club, Streator IL. Fees, deadlines, weigh-ins, and official registration links.">
+  <title>Tournament Sign-Ups | Streator Bulldog Wrestling</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>Tournament <span>Sign-Ups</span></h1>
+      <p class="lede">Every tournament left on the club schedule, starting with <b>DC Bolts Bash on Sunday, Dec 27</b> — with the official sign-up link, fee, and deadline. Tap <b>Sign Up</b> to register.</p>
+    </header>
+    <main class="content">
+      <div class="filters" id="filters" role="group" aria-label="Filter tournaments"></div>
+      <p class="snapshot" id="snapshot"></p>
+      <div class="list" id="list"></div>
+      <section class="post" id="postseason" hidden>
+        <div class="post-head">
+          <h2>IKWF <span>Postseason</span></h2>
+          <p id="post-intro"></p>
+        </div>
+        <div class="post-list" id="post-list"></div>
+      </section>
+      <p class="disclaimer" id="disclaimer"></p>
+      <noscript>
+        <p class="noscript">Turn on JavaScript to see the tournament list and sign-up links.</p>
+      </noscript>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
