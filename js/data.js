@@ -13,7 +13,7 @@
 */
 window.CLUB = {
   snapshot:
-    "Counts as of Tue, Dec 15, 2026 — a snapshot. The page does not update itself; next refresh Sat, Dec 19.",
+    "Counts as of Sat, Dec 19, 2026 — a snapshot. The page does not update itself.",
   disclaimer:
     "Always check the official listing for the latest fee, deadline and rules. TBA means the organizer has not published it yet.",
   postseasonIntro:
@@ -39,9 +39,10 @@ window.CLUB = {
       weighin:
         "Sunday, Dec 27, 6:00–8:00 AM at Dunlap High School — on site the morning of the tournament.",
       cap: "Cap: 400 wrestlers",
-      countLine: "Registered count not published yet",
+      countLine: "359 registered · 90% full",
+      pct: 90,
       countNote:
-        "The TrackWrestling wrestler list releases Dec 24 at 10:00 PM CT. Registration closes at 400 wrestlers or the deadline, whichever comes first.",
+        "41 spots left before the 400 cap (closes at 400 wrestlers or Fri, Dec 25 at 10 PM CT, whichever comes first).",
       platform: "FloWrestling",
       href: "https://www.flowrestling.org/events/16329571/information",
       more: {
@@ -69,8 +70,9 @@ window.CLUB = {
       weighin:
         "At your own facility, within 24 hours of the tournament (no Sunday-morning weigh-ins).",
       cap: "Cap: 1,250 wrestlers",
-      countLine: "488 registered · 39% full",
-      pct: 39,
+      countLine: "711 registered · 57% full",
+      pct: 57,
+      countNote: "539 spots left — registration closes Sun, Dec 20 at 11:59 PM CST.",
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=290583132",
       more: {
@@ -98,7 +100,7 @@ window.CLUB = {
       weighin: "Weights go to the host by Sat, Jan 9, 5 PM.",
       cap: "Cap: 400 wrestlers",
       countLine: "Registered count not released yet",
-      countNote: "The wrestler list releases Jan 10.",
+      countNote: "The wrestler list releases Jan 10 at 9:00 AM CT.",
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291748132",
       more: {
@@ -125,8 +127,8 @@ window.CLUB = {
       onsite: false,
       weighin: "Within 24 hours of the tournament.",
       cap: "Cap: 500 wrestlers",
-      countLine: "200 registered · 40% full",
-      pct: 40,
+      countLine: "243 registered · 49% full",
+      pct: 49,
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440309132",
       more: {
@@ -153,7 +155,7 @@ window.CLUB = {
       onsite: false,
       weighin: "Clubs weigh in by Sat, Jan 23, 1 PM.",
       cap: "Cap: TBA",
-      countLine: "158 registered",
+      countLine: "240 registered",
       countNote: "No cap is published yet, so there is no % full.",
       platform: "USA Bracketing",
       href: "https://www.usabracketing.com/events/e72bc284-09b9-4547-9d4e-5c6e6db7c90b/?role=public",
@@ -180,7 +182,7 @@ window.CLUB = {
       weighin: "Turned in by 4 PM Sat, Jan 30.",
       cap: "Cap: 500 wrestlers",
       countLine: "Registered count not released yet",
-      countNote: "The wrestler list releases Jan 31.",
+      countNote: "The wrestler list releases Jan 31 at 8:00 AM CT.",
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=291701132",
       flyer: "https://www.ikwf.org/wp-content/uploads/lasallePeru27.pdf",
@@ -198,12 +200,13 @@ window.CLUB = {
       addr: "202 W Lincoln Ave, Streator, IL 61364",
       vname: "Streator High School",
       fee: "$35 / wrestler",
-      deadline: "TBA",
+      deadline: "Sat, Feb 6, 8 PM CT",
       extras: [],
       onsite: false,
       weighin: "Satellite weigh-ins — details go out to clubs.",
       cap: "Cap: 400 wrestlers",
-      countLine: "Registered count pending",
+      countLine: "8 registered · 2% full",
+      pct: 2,
       platform: "",
       href: "",
       flyer: "https://www.ikwf.org/wp-content/uploads/streator27.jpeg",
