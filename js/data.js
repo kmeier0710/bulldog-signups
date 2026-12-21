@@ -231,7 +231,7 @@ window.CLUB = {
       btn: "Event Listing — FloWrestling →",
       href: "https://www.flowrestling.org/events/16324432",
       footnote: "Registration is not open yet. The button opens the event listing.",
-      flyer: "https://www.trackwrestling.com/tw/uploads/O-1588160132-clipper_clash_compressed.jpg",
+      flyer: "https://www.trackwrestling.com/tw/uploads/O-1588160132-clipper_clash_2027_compressed.jpg",
     },
   ],
 
