@@ -13,7 +13,7 @@
 */
 window.CLUB = {
   snapshot:
-    "Counts as of Sat, Dec 19, 2026 — a snapshot. The page does not update itself.",
+    "Counts as of Sun, Dec 20, 2026 (9 PM CT) — a snapshot. The page does not update itself.",
   disclaimer:
     "Always check the official listing for the latest fee, deadline and rules. TBA means the organizer has not published it yet.",
   postseasonIntro:
@@ -26,9 +26,8 @@ window.CLUB = {
       mon: "DEC",
       year: "2026",
       name: "DC Bolts Bash",
-      closes: "Dec 25",
-      status: "open",
-      statusLabel: "Registration open",
+      status: "closed",
+      statusLabel: "Registration closed",
       venue: "Dunlap High School, 5220 Legion Hall Rd, Dunlap, IL 61525",
       addr: "5220 Legion Hall Rd, Dunlap, IL 61525",
       vname: "Dunlap High School",
@@ -39,10 +38,9 @@ window.CLUB = {
       weighin:
         "Sunday, Dec 27, 6:00–8:00 AM at Dunlap High School — on site the morning of the tournament.",
       cap: "Cap: 400 wrestlers",
-      countLine: "359 registered · 90% full",
-      pct: 90,
-      countNote:
-        "41 spots left before the 400 cap (closes at 400 wrestlers or Fri, Dec 25 at 10 PM CT, whichever comes first).",
+      countLine: "369 registered · 92% full",
+      pct: 92,
+      countNote: "Registration is closed on FloWrestling and TrackWrestling.",
       platform: "FloWrestling",
       href: "https://www.flowrestling.org/events/16329571/information",
       more: {
@@ -65,14 +63,14 @@ window.CLUB = {
       vname: "Bolingbrook High School",
       fee: "$40 / wrestler",
       deadline: "Sun, Dec 20, 11:59 PM CST",
-      extras: ["Closes sooner at 1,250", "USAW card + IKWF roster required"],
+      extras: ["Closes sooner at 1,150", "USAW card + IKWF roster required"],
       onsite: false,
       weighin:
         "At your own facility, within 24 hours of the tournament (no Sunday-morning weigh-ins).",
-      cap: "Cap: 1,250 wrestlers",
-      countLine: "711 registered · 57% full",
-      pct: 57,
-      countNote: "539 spots left — registration closes Sun, Dec 20 at 11:59 PM CST.",
+      cap: "Cap: 1,150 wrestlers (per TrackWrestling)",
+      countLine: "810 registered · 70% full",
+      pct: 70,
+      countNote: "340 spots left — closes Sun, Dec 20 at 11:59 PM CST (flyer listed 1,250 cap).",
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=290583132",
       more: {
@@ -127,8 +125,8 @@ window.CLUB = {
       onsite: false,
       weighin: "Within 24 hours of the tournament.",
       cap: "Cap: 500 wrestlers",
-      countLine: "243 registered · 49% full",
-      pct: 49,
+      countLine: "255 registered · 51% full",
+      pct: 51,
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440309132",
       more: {
@@ -155,7 +153,7 @@ window.CLUB = {
       onsite: false,
       weighin: "Clubs weigh in by Sat, Jan 23, 1 PM.",
       cap: "Cap: TBA",
-      countLine: "240 registered",
+      countLine: "251 registered",
       countNote: "No cap is published yet, so there is no % full.",
       platform: "USA Bracketing",
       href: "https://www.usabracketing.com/events/e72bc284-09b9-4547-9d4e-5c6e6db7c90b/?role=public",
@@ -205,7 +203,7 @@ window.CLUB = {
       onsite: false,
       weighin: "Satellite weigh-ins — details go out to clubs.",
       cap: "Cap: 400 wrestlers",
-      countLine: "8 registered · 2% full",
+      countLine: "9 registered · 2% full",
       pct: 2,
       platform: "",
       href: "",
