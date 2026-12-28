@@ -13,7 +13,7 @@
 */
 window.CLUB = {
   snapshot:
-    "Counts as of Sun, Dec 20, 2026 (9 PM CT) — a snapshot. The page does not update itself.",
+    "Counts as of Mon, Dec 28, 2026 (9:22 AM CT) — a snapshot. The page does not update itself.",
   disclaimer:
     "Always check the official listing for the latest fee, deadline and rules. TBA means the organizer has not published it yet.",
   postseasonIntro:
@@ -55,22 +55,22 @@ window.CLUB = {
       mon: "JAN",
       year: "2027",
       name: "Bob Jahn Memorial",
-      closes: "Dec 20",
+      closes: "Dec 30",
       status: "open",
       statusLabel: "Registration open",
       venue: "Bolingbrook High School, 365 Raider Way, Bolingbrook, IL 60440",
       addr: "365 Raider Way, Bolingbrook, IL 60440",
       vname: "Bolingbrook High School",
       fee: "$40 / wrestler",
-      deadline: "Sun, Dec 20, 11:59 PM CST",
+      deadline: "Wed, Dec 30, 11:59 PM CST",
       extras: ["Closes sooner at 1,150", "USAW card + IKWF roster required"],
       onsite: false,
       weighin:
         "At your own facility, within 24 hours of the tournament (no Sunday-morning weigh-ins).",
       cap: "Cap: 1,150 wrestlers (per TrackWrestling)",
-      countLine: "810 registered · 70% full",
-      pct: 70,
-      countNote: "340 spots left — closes Sun, Dec 20 at 11:59 PM CST (flyer listed 1,250 cap).",
+      countLine: "1,009 registered · 88% full",
+      pct: 88,
+      countNote: "141 spots left — closes Wed, Dec 30 at 11:59 PM CST (flyer listed 1,250 cap).",
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=290583132",
       more: {
@@ -125,8 +125,8 @@ window.CLUB = {
       onsite: false,
       weighin: "Within 24 hours of the tournament.",
       cap: "Cap: 500 wrestlers",
-      countLine: "255 registered · 51% full",
-      pct: 51,
+      countLine: "376 registered · 75% full",
+      pct: 75,
       platform: "TrackWrestling",
       href: "https://www.trackwrestling.com/registration/TW_Register.jsp?tournamentGroupId=440309132",
       more: {
@@ -153,7 +153,7 @@ window.CLUB = {
       onsite: false,
       weighin: "Clubs weigh in by Sat, Jan 23, 1 PM.",
       cap: "Cap: TBA",
-      countLine: "251 registered",
+      countLine: "330 registered",
       countNote: "No cap is published yet, so there is no % full.",
       platform: "USA Bracketing",
       href: "https://www.usabracketing.com/events/e72bc284-09b9-4547-9d4e-5c6e6db7c90b/?role=public",
@@ -203,8 +203,8 @@ window.CLUB = {
       onsite: false,
       weighin: "Satellite weigh-ins — details go out to clubs.",
       cap: "Cap: 400 wrestlers",
-      countLine: "9 registered · 2% full",
-      pct: 2,
+      countLine: "16 registered · 4% full",
+      pct: 4,
       platform: "",
       href: "",
       flyer: "https://www.ikwf.org/wp-content/uploads/streator27.jpeg",
